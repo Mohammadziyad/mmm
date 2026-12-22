@@ -1,0 +1,8 @@
+[
+  {"issue_id": "ISS-1", "title": "Login button fails", "priority": "high", "status": "open"},
+  {"issue_id": "ISS-2", "title": "Typo in footer", "priority": "low", "status": "closed"},
+  {"issue_id": "ISS-3", "title": "Database timeout", "priority": "critical", "status": "in_progress"},
+  {"issue_id": "ISS-1", "title": "Duplicate ID test", "priority": "medium", "status": "open"},
+  {"issue_id": "ISS-4", "title": "", "priority": "low", "status": "open"},
+  {"issue_id": "ISS-5", "title": "Bad priority test", "priority": "urgent", "status": "open"}
+]
