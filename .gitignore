@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+devinsight_week03.db
+.env
