@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Issue Details{% endblock %}
+{% block content %}
+<div class="card shadow-sm" id="detail-card" data-issue-id="{{ issue_id }}">
+  <div class="card-body">
+    <a href="/" class="btn btn-link px-0 mb-2">&larr; Back to Issues</a>
+    <div id="detail-content">Loading issue #{{ issue_id }}...</div>
+  </div>
+</div>
+{% endblock %}
