@@ -92,3 +92,15 @@ Response: No Content (verified after restart persistence check).
 ```bash
 cd /d "C:\Users\nopie\Desktop\week quest 3\mmm"
 .venv\Scripts\uvicorn.exe backend.main:app --reload
+
+## Week 05 — Issue-Category Classifier & Evaluation
+- Label rules & data hygiene: `ml/labels.md`
+- Data preparation & grouped split: `ml/prepare_data.py`
+- Pipeline training, baseline comparison & error analysis: `ml/train_eval.py`
+- Evaluation report: `docs/week-05/evaluation.md`
+
+### Run Week 05 Locally
+```cmd
+cd /d "C:\Users\nopie\Desktop\week quest 3\mmm"
+.venv\Scripts\python.exe ml\prepare_data.py
+.venv\Scripts\python.exe ml\train_eval.py
