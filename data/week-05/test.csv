@@ -1,0 +1,9 @@
+group_id,text,label
+g4,Static CSS fails to load with NotSameOrigin,ui
+g5,Modal backdrop stays visible after closing,ui
+g9,Dark mode contrast too low on badges,ui
+g20,POST /issues returns 500 on malformed payload,backend
+g21,PATCH /issues ignores status validation error,backend
+g24,Uvicorn worker leaks memory after retries,backend
+g29,API docs example payload uses old field name,docs
+g33,Changelog missing status enum values,docs

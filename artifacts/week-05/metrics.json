@@ -1,0 +1,344 @@
+{
+  "seed": 42,
+  "labels": [
+    "auth",
+    "backend",
+    "docs",
+    "ui"
+  ],
+  "splits": {
+    "train": 23,
+    "dev": 9,
+    "test": 8
+  },
+  "baseline_dev": {
+    "accuracy": 0.2222222222222222,
+    "macro_precision": 0.05555555555555555,
+    "macro_recall": 0.25,
+    "macro_f1": 0.09090909090909091,
+    "weighted_f1": 0.08080808080808081,
+    "per_class": {
+      "auth": {
+        "precision": 0.2222222222222222,
+        "recall": 1.0,
+        "f1-score": 0.36363636363636365,
+        "support": 2.0
+      },
+      "backend": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "docs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "ui": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "accuracy": 0.2222222222222222,
+      "macro avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.25,
+        "f1-score": 0.09090909090909091,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.04938271604938271,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.08080808080808081,
+        "support": 9.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "baseline_test": {
+    "accuracy": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0,
+    "per_class": {
+      "auth": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "backend": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "docs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "ui": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "accuracy": 0.0,
+      "macro avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "weighted avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "model_dev": {
+    "accuracy": 0.2222222222222222,
+    "macro_precision": 0.05555555555555555,
+    "macro_recall": 0.25,
+    "macro_f1": 0.09090909090909091,
+    "weighted_f1": 0.08080808080808081,
+    "per_class": {
+      "auth": {
+        "precision": 0.2222222222222222,
+        "recall": 1.0,
+        "f1-score": 0.36363636363636365,
+        "support": 2.0
+      },
+      "backend": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "docs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "ui": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "accuracy": 0.2222222222222222,
+      "macro avg": {
+        "precision": 0.05555555555555555,
+        "recall": 0.25,
+        "f1-score": 0.09090909090909091,
+        "support": 9.0
+      },
+      "weighted avg": {
+        "precision": 0.04938271604938271,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.08080808080808081,
+        "support": 9.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "model_test": {
+    "accuracy": 0.0,
+    "macro_precision": 0.0,
+    "macro_recall": 0.0,
+    "macro_f1": 0.0,
+    "weighted_f1": 0.0,
+    "per_class": {
+      "auth": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "backend": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "docs": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 2.0
+      },
+      "ui": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0
+      },
+      "accuracy": 0.0,
+      "macro avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      },
+      "weighted avg": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 8.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "test_errors": [
+    {
+      "text": "Static CSS fails to load with NotSameOrigin",
+      "true": "ui",
+      "pred": "auth"
+    },
+    {
+      "text": "Modal backdrop stays visible after closing",
+      "true": "ui",
+      "pred": "auth"
+    },
+    {
+      "text": "Dark mode contrast too low on badges",
+      "true": "ui",
+      "pred": "backend"
+    },
+    {
+      "text": "POST /issues returns 500 on malformed payload",
+      "true": "backend",
+      "pred": "auth"
+    },
+    {
+      "text": "PATCH /issues ignores status validation error",
+      "true": "backend",
+      "pred": "auth"
+    },
+    {
+      "text": "Uvicorn worker leaks memory after retries",
+      "true": "backend",
+      "pred": "auth"
+    },
+    {
+      "text": "API docs example payload uses old field name",
+      "true": "docs",
+      "pred": "auth"
+    },
+    {
+      "text": "Changelog missing status enum values",
+      "true": "docs",
+      "pred": "auth"
+    }
+  ]
+}

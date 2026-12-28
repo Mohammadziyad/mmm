@@ -1,0 +1,10 @@
+group_id,text,label
+g1,Dashboard table overflows on mobile view,ui
+g1,Dashboard table overflows on mobile viewport,ui
+g6,Search input loses focus after typing,ui
+g17,Role check rejects valid maintainer token,auth
+g18,Logout does not clear local session state,auth
+g22,List issues query times out with large offset,backend
+g28,README missing local uvicorn run command,docs
+g28,README lacks uvicorn startup instructions,docs
+g32,Environment setup lists deprecated Python flag,docs

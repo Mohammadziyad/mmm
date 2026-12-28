@@ -1,0 +1,24 @@
+group_id,text,label
+g2,Navbar links wrap awkwardly on small screens,ui
+g3,Button alignment broken inside issue card,ui
+g7,Empty state message clipped on narrow width,ui
+g8,Issue detail page missing back link spacing,ui
+g10,Login crash when password field is empty,auth
+g10,Login crashes on empty password submit,auth
+g11,JWT token expires immediately after refresh,auth
+g12,Unauthorized user can access admin route,auth
+g13,Password reset email link returns invalid,auth
+g14,Session cookie dropped after page reload,auth
+g15,OAuth callback fails with state mismatch,auth
+g16,Account locked after two failed attempts,auth
+g19,SQLite database locked during concurrent writes,backend
+g19,Database is locked on concurrent PATCH requests,backend
+g23,Foreign key constraint missing on delete,backend
+g25,TemplateResponse raises TypeError on startup,backend
+g26,CORS preflight rejected for allowed origin,backend
+g27,Transaction rollback skipped on IntegrityError,backend
+g30,Week 04 evidence link points to wrong path,docs
+g31,Contributing guide omits .gitignore DB note,docs
+g34,Architecture diagram label is misspelled,docs
+g35,Quickstart forgets virtual environment activation,docs
+g36,Error code table omits 422 response details,docs
