@@ -19,3 +19,6 @@ def get_db():
         yield db
     finally:
         db.close()
+@app.get("/health")
+def health_check():
+    return {"status": "ok"}            
