@@ -94,9 +94,9 @@ cd /d "C:\Users\nopie\Desktop\week quest 3\mmm"
 * **Deployment Evidence:** `docs/week-06/deployment-evidence.md`
 
 ```
-## Final Capstone Delivery (Week 08)
+## Final Capstone Delivery (Week 07)
 - **Contributors:** محمد زياد جرو (`@Mohammadziyad`) — Collaborator: `GhostReaperXX` (keep access/invite active)
-- **Final Documentation:** `docs/week-08/final-delivery.md`
+- **Final Documentation:** `docs/week-07/final-delivery.md`
 - **Live HTTPS App:** https://mmm-d349.onrender.com
 - **Release Tag:** `v1.0.0-capstone`
 - **Run & Test Commands:**
