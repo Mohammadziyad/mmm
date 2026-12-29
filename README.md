@@ -104,3 +104,9 @@ cd /d "C:\Users\nopie\Desktop\week quest 3\mmm"
 cd /d "C:\Users\nopie\Desktop\week quest 3\mmm"
 .venv\Scripts\python.exe ml\prepare_data.py
 .venv\Scripts\python.exe ml\train_eval.py
+
+## Live Deployment (Week 06)
+- **Web App:** https://mmm-d349.onrender.com
+- **Health Endpoint:** https://mmm-d349.onrender.com/health
+- **Database:** Neon PostgreSQL (configured via `DATABASE_URL`, with local SQLite fallback)
+- **Deployment Evidence:** `docs/week-06/deployment-evidence.md`
