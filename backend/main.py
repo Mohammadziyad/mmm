@@ -85,3 +85,6 @@ def delete_issue(issue_id: int, db: Session = Depends(get_db)):
     except SQLAlchemyError:
         db.rollback()
         raise HTTPException(status_code=500, detail="Database error while deleting issue")
+@app.get("/health")
+def health_check():
+    return {"status": "ok"}
